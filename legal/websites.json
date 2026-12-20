@@ -35,7 +35,7 @@
     "terms_url": "https://www.cao.go.jp/notice/rule.html",
     "source": {
       "type": "packref",
-      "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-www.cao.go.jp-r70325.json",
+      "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-www.cao.go.jp-r70325.json"
     },
     "legal_key": "-ddsd-terms-www.cao.go.jp-r70325"
   },
