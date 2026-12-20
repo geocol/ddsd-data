@@ -18,6 +18,9 @@
     ["https://data.city.yokohama.lg.jp/", "ckan", "data.city.yokohama.lg.jp", {
       "tags": ["横浜市"]
     }],
+    ["https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu", "drupal", "www.iiif.ku-orcas.kansai-u.ac.jp-hakuen_yinpu", {
+      "tags": ["iiif", "関西大学デジタルアーカイブ", "関西大学"]
+    }],
     ["https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/fragments/packref.json", "packref", "fragments", {
       "base_url": "https://raw.githubusercontent.com/geocol/ddsd-snapshots/refs/heads/master/data/fragments/list.json",
       "tags": ["ddsd fragment packrefs"]

@@ -9,9 +9,6 @@
       "file:r:dcatus.json": {
         "url": "dcatus.json"
       },
-      "file:r:drupal.json": {
-        "url": "drupal.json"
-      },
       "file:r:iiif.json": {
         "url": "iiif.json"
       },
