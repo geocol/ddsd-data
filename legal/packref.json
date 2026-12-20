@@ -12,6 +12,9 @@
       "file:r:drupal.json": {
         "url": "drupal.json"
       },
+      "file:r:iiif.json": {
+        "url": "iiif.json"
+      },
       "file:r:websites.json": {
         "url": "websites.json"
       },

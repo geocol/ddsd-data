@@ -161,7 +161,7 @@
     "legal_key": "-ddsd-terms-data.yafjp.org"
   },
   {
-    "terms_url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
+    "terms_url": "http://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
     "source": {
       "type": "packref",
       "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-www.iiif.ku-orcas.kansai-u.ac.jp.json"
