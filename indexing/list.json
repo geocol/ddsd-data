@@ -18,6 +18,12 @@
     ["https://data.city.yokohama.lg.jp/", "ckan", "data.city.yokohama.lg.jp", {
       "tags": ["横浜市"]
     }],
+    ["https://www.iiif.ku-orcas.kansai-u.ac.jp/books", "drupal", "www.iiif.ku-orcas.kansai-u.ac.jp-books", {
+      "tags": ["iiif", "関西大学デジタルアーカイブ", "関西大学"]
+    }],
+    ["https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_bunko", "drupal", "www.iiif.ku-orcas.kansai-u.ac.jp-hakuen_bunko", {
+      "tags": ["iiif", "関西大学デジタルアーカイブ", "関西大学"]
+    }],
     ["https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu", "drupal", "www.iiif.ku-orcas.kansai-u.ac.jp-hakuen_yinpu", {
       "tags": ["iiif", "関西大学デジタルアーカイブ", "関西大学"]
     }],
