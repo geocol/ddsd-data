@@ -5,7 +5,7 @@
     "files": {
       "file:r:page": {
         "url": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
-        "# XXX sha256": "60c399e1a0200bd38b55851b76abb154110a137a1a398a43133b42d65457ceae"
+        "sha256": "c369421ae7fb49b45a3a4f93ed6e66dc20ca460beb2264b84ed241b1ab5074be"
       }
     },
     "skip_other_files": true

@@ -5,7 +5,7 @@
     "files": {
       "file:r:page": {
         "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
-        "# XXX sha256": "60c399e1a0200bd38b55851b76abb154110a137a1a398a43133b42d65457ceae"
+        "sha256": "9ee5ae152240bcfd20d53a93b64dba61849c1c2664500ea5effd3eea67b276aa"
       }
     },
     "skip_other_files": true

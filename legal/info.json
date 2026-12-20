@@ -16,6 +16,14 @@
   "CC0-1.0": {
     "is_free": "free"
   },
+  "CC-PDM-1.0": {
+    "is_free": "free",
+    "label": "Public Domain Mark 1.0 Universal",
+    "lang": "en",
+    "dir": "ltr",
+    "writing_mode": "horizontal-tb",
+    "full_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
 
   "-ddsd-cc-by": {
     "is_free": "free",

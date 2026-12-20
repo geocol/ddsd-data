@@ -5,7 +5,7 @@
     "files": {
       "file:r:page": {
         "url": "https://www.cao.go.jp/notice/rule.html",
-        "sha256": "unknown"
+        "sha256": "d331a62f2c196033c27cd11ca5f1501a9c0d4e6c711aba3dd15a4ab122c240a9"
       }
     },
     "skip_other_files": true
