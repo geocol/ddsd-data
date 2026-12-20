@@ -16,7 +16,7 @@
   "CC0-1.0": {
     "is_free": "free"
   },
-  
+
   "-ddsd-cc-by": {
     "is_free": "free",
     "notice": {
@@ -114,6 +114,37 @@
     "writing_mode": "horizontal-tb",
     "label": "Creative Commons Attribution 4.0 International",
     "full_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+
+  "-ddsd-terms-www.iiif.ku-orcas.kansai-u.ac.jp": {
+    "lang": "ja", "dir": "ltr", "writing_mode": "horizontal-tb",
+    "label": "二次利用に際してのお願い",
+    "full_url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
+    "notice": {
+      "template_not_modified": "『{title}』（関西大学デジタルアーカイブ. <{url}>.より転載）",
+      "template": "『{title}』（関西大学デジタルアーカイブ. <{url}>.より転載）を加工して作成",
+      "need_holder": true,
+      "holder": "関西大学デジタルアーカイブ",
+      "need_title": true,
+      "need_url": true,
+      "need_modified_flag": true
+    },
+    "is_free": "free"
+  },
+  "-ddsd-terms-rmda.kulib.kyoto-u.ac.jp-free-license": {
+    "lang": "ja", "dir": "ltr", "writing_mode": "horizontal-tb",
+    "label": "画像二次利用自由（所蔵表示）",
+    "full_url": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+    "notice": {
+      "template_not_modified": "『{title}』（京都大学所蔵）",
+      "template": "『{title}』（京都大学所蔵）を改変",
+      "need_holder": true,
+      "holder": "京都大学附属図書館",
+      "need_title": true,
+      "need_url": true,
+      "need_modified_flag": true
+    },
+    "is_free": "unknown"
   },
 
   "-ddsd-jpgov-standard": {
@@ -271,6 +302,21 @@
       "need_title": true,
       "need_url": true,
       "need_modified_flag": true
+    },
+
+    "alt": [
+      {
+        "type": "license",
+        "key": "-ddsd-pdl1.0"
+      }
+    ]
+  },
+  "-ddsd-terms-www.cao.go.jp-r70325": {
+    "lang": "ja", "dir": "ltr", "writing_mode": "horizontal-tb",
+    "label": "内閣府ホームページ利用規約 (令和7年3月25日現在)",
+    "full_url": "https://www.cao.go.jp/notice/rule.html",
+    "notice": {
+      "holder": "内閣府"
     },
 
     "alt": [

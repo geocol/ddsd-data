@@ -32,6 +32,14 @@
     "legal_key": "-ddsd-terms-www.gsj.jp"
   },
   {
+    "terms_url": "https://www.cao.go.jp/notice/rule.html",
+    "source": {
+      "type": "packref",
+      "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-www.cao.go.jp-r70325.json",
+    },
+    "legal_key": "-ddsd-terms-www.cao.go.jp-r70325"
+  },
+  {
     "terms_url": "https://www.jma.go.jp/jma/kishou/info/coment.html",
     "source": {
       "type": "packref",
@@ -151,6 +159,22 @@
       "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-data.yafjp.org.json"
     },
     "legal_key": "-ddsd-terms-data.yafjp.org"
+  },
+  {
+    "terms_url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
+    "source": {
+      "type": "packref",
+      "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-www.iiif.ku-orcas.kansai-u.ac.jp.json",
+    },
+    "legal_key": "-ddsd-terms-www.iiif.ku-orcas.kansai-u.ac.jp"
+  },
+  {
+    "terms_url": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+    "source": {
+      "type": "packref",
+      "url": "https://raw.githubusercontent.com/geocol/ddsd-data/master/packref/legal/terms-rmda.kulib.kyoto-u.ac.jp-free-license.json"
+    },
+    "legal_key": "-ddsd-terms-rmda.kulib.kyoto-u.ac.jp-free-license"
   },
   
   {
